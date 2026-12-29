@@ -1,0 +1,17 @@
+services:
+  nexusdesk:
+    build: .
+    container_name: nexusdesk-itsm
+    ports:
+      - "4000:4000"
+    environment:
+      - PORT=4000
+      - JWT_SECRET=${JWT_SECRET:-change-me-in-production-secret}
+    volumes:
+      - nexusdesk_data:/app/backend/data
+      - nexusdesk_uploads:/app/backend/uploads
+    restart: unless-stopped
+
+volumes:
+  nexusdesk_data:
+  nexusdesk_uploads:

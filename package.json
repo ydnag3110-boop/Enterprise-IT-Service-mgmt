@@ -1,0 +1,15 @@
+{
+  "name": "nexusdesk-itsm-portal",
+  "version": "1.0.0",
+  "description": "Enterprise IT Service Management (ITSM) & Incident Management Portal",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "seed": "npm --prefix backend run seed",
+    "test:e2e": "node tests/api.test.mjs"
+  }
+}
